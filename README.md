@@ -1,16 +1,15 @@
-# 👋 Hi, I'm Raúl Pérez Portolés
-### PHP Backend Developer | Full Stack Developer
+<div align="center">
+<img src="https://js-readme-typing-svg.vercel.app/svg?lines=%3E+Ra%C3%BAl+P%C3%A9rez+Portol%C3%A9s;%3E+PHP+Backend+Developer;%3E+Full+Stack+Developer&fontFamily=JetBrains+Mono&fontSize=24&fontWeight=500&color=6772e5&background=transparent&width=700&height=60&printSpeed=10&eraseSpeed=10&delayBetweenLines=1000&cursorStyle=underlined&multiLine=false&eraseMode=line&repeat=true&horizontalAlign=center&verticalAlign=middle" alt="Typing header" />
 
-## 👨‍💻 About Me [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://perezraul.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20website-6772e5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://perezraul.github.io/portfolio/)
+</div>
+
+## 👨‍💻 About Me 
 I am a **Full Stack Developer** specialized in PHP (Laravel) and JavaScript (Vue). I have 9 years of experience in web and application development. Throughout my career, I have worked on diverse projects that have allowed me to refine my knowledge of back-end and front-end technologies, as well as collaborate closely with multidisciplinary teams.
 
 I am characterized as an organized, detail-oriented, proactive professional with a great ability for self-taught learning when necessary. I enjoy teamwork and contributing innovative and efficient solutions.
 
-I am open to new job opportunities that allow me to continue growing alongside the company and contribute with my technical experience and professional commitment.
-
 I enjoy designing maintainable software, solving complex technical challenges and building scalable applications using modern development practices.
-
-I'm particularly interested in **Backend Development, Software Architecture and Full Stack Development**.
 
 🔎 **Currently looking for new opportunities as a PHP Backend Developer or Full Stack Developer.**
 
@@ -20,70 +19,121 @@ I'm particularly interested in **Backend Development, Software Architecture and 
 - **Intermediate Technician in Microcomputer Systems and Networks (SMX) | Centre d'Estudis Joan XXIII | 2011–2013**
 
 ## 🛠️ Tech Stack
-### Backend
-<p align="left"><img src="https://skillicons.dev/icons?i=php,laravel" alt="Backend technologies"/></p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### Frontend
-<p align="left"><img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,jquery,vue" alt="Frontend technologies"/></p>
+### ⚙️ Backend
+<p align="left">
+<img src="https://skillicons.dev/icons?i=php,laravel" alt="Backend technologies"/>
+</p>
+</td>
+<td width="50%" valign="top">
 
-### Databases
-<p align="left"><img src="https://skillicons.dev/icons?i=mysql,redis,sqlite" alt="Databases technologies"/></p>
+### 🎨 Frontend
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,jquery,vue" alt="Frontend technologies"/>
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### Tools & Environment
+### 🗄️ Databases
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql,redis,sqlite" alt="Databases technologies"/>
+</p>
+</td>
+<td width="50%" valign="top">
 
-<p align="left"><img src="https://skillicons.dev/icons?i=docker,git,github,bitbucket,gitlab,phpstorm,vscode,linux,aws" alt="Development tools"/></p>
+### 🔧 Tools & Environment
+<p align="left">
+<img src="https://skillicons.dev/icons?i=docker,git,github,bitbucket,gitlab,phpstorm,vscode,linux,aws" alt="Development tools"/> 
+</p>
+</td>
+</tr>
+</table>
 
-### Architecture & Methodologies
-- Object-Oriented Programming (OOP)
-- MVC Architecture
-- Hexagonal Architecture
-- Domain-Driven Design (DDD)
-- RESTful APIs
-- Clean Code & SOLID principles
-- Dependency Injection
+### 🏗️ Architecture & Methodologies
+```text
+├── Object-Oriented Programming (OOP)
+├── MVC Architecture
+├── Hexagonal Architecture
+├── Domain-Driven Design (DDD)
+├── RESTful APIs
+├── Clean Code & SOLID principles
+└── Dependency Injection
+```
 
 ## 🚀 Featured Projects
-
-### ⏱️ Time Tracker
+<table>
+<tr>
+<td width="50%" valign="top">
+⏱️ Time Tracker
 
 A time-tracking application developed with Laravel, including domain events and RabbitMQ integration.
 
-**Technologies:** PHP · Laravel · MySQL · RabbitMQ · Docker
+Technologies:
+
+PHP · Laravel · MySQL · RabbitMQ · Docker
 
 [View repository →](https://github.com/PerezRaul/time-tracker)
+</td>
+<td width="50%" valign="top">
+📋 Task Manager
 
-### 📋 Task Manager
+A task management application focused on backend architecture, API development and separation of responsibilities.</p>
 
-A task management application focused on backend architecture, API development and separation of responsibilities.
+Technologies:
 
-**Technologies:** PHP · Laravel · MySQL · REST API
+PHP · Laravel · MySQL · REST API
 
 [View repository →](https://github.com/PerezRaul/task-manager)
-
-### 📦 Stock Manager
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+📦 Stock Manager
 
 A stock management application developed with PHP.
 
-**Technologies:** PHP · Laravel ecosystem
+Technologies:
+
+PHP · Laravel ecosystem
 
 [View repository →](https://github.com/PerezRaul/stock-manager)
+</td>
+<td width="50%" valign="top">
+🌐 Personal Portfolio
 
-### 🌐 Personal Portfolio
+Developer portfolio, built to showcase my experience, skills and projects.
 
-My personal developer portfolio, built to showcase my experience, skills and projects.
+Technologies:
 
-**Technologies:** Vue 3 · JavaScript · Bootstrap 5.3
+Vue 3 · JavaScript · Bootstrap 5.3
 
 [View repository →](https://github.com/PerezRaul/portfolio)
+</td>
+</tr>
+</table>
 
 ## 📊 GitHub Statistics
+<div align="center">
+
 [![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=PerezRaul)](https://github.com/stats-organization/github-stats-extended)
+</div>
 
 ## 🤝 Let's Connect!
 I'm always interested in connecting with other developers, sharing knowledge and exploring new professional opportunities.
 
+<div align="center">
+
 [![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/ra%C3%BAl-p%C3%A9rez-portol%C3%A9s-0612b1129/)
 [![Github](https://skillicons.dev/icons?i=github)](https://github.com/PerezRaul)
 [![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:raul.perez.portoles@gmail.com)
+</div>
 
-### ⭐ Thanks for visiting my profile!
+<div align="center">
+
+## ⭐ Thanks for visiting my profile!
+</div>
